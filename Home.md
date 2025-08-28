@@ -95,12 +95,11 @@ behavior:
       - '069a79f4-44e9-4726-a5be-fca90e38aaf5'
       - '127.0.0.1'
 ```
-2. Enable `use-permission-exemption` in the `config.yml` and give the targeted player the `connectionguard.exemption.vpn` or `connectionguard.exemption.geo` permission. This requires LuckPerms, if you're using Connection Guard on a Spigot or BungeeCord server. On Velocity, you can just enable it in the config and use whatever permission system you like.
+2. Enable `use-permission-exemption` in the `config.yml` and give the targeted player the `connectionguard.exemption.vpn` or `connectionguard.exemption.geo` permission. This requires LuckPerms.
 ```yaml
 behavior:
   vpn:
     # If enabled, players with the permission connectionguard.exemption.vpn will not be flagged as vpn players.
-    # Only available on Velocity or when having LuckPerms installed on Spigot or BungeeCord.
     use-permission-exemption: false
 ```
 
