@@ -11,5 +11,5 @@ Current documentation:
   - [Access rules](https://github.com/gerolndnr/connection-guard/blob/master/docs/ACCESS_RULES.md)
   - [Troubleshooting](https://github.com/gerolndnr/connection-guard/blob/master/docs/TROUBLESHOOTING.md)
   - [Dashboard (Cloud)](https://github.com/gerolndnr/connection-guard/blob/master/docs/CLOUD.md)
-- **Custom detection services:** [Custom-Services](Custom-Services), kept here because the shipped `config.yml` links to it.
+- **Custom detection services:** [docs/PROVIDERS.md](https://github.com/gerolndnr/connection-guard/blob/master/docs/PROVIDERS.md#custom-services). The [Custom-Services](Custom-Services) page only points there, for `config.yml` files of older versions that still link to it.
 - **Help:** [GitHub issues](https://github.com/gerolndnr/connection-guard/issues)
